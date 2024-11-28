@@ -36,7 +36,7 @@ cd Downloads/
 and then create the environment by typing:
 
 ```console
-conda env create -f ksa206.yml
+conda env create -f ksa205.yml
 ```
 
 <p align="center">
