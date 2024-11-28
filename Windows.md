@@ -11,7 +11,7 @@ To install:
 1. Go to your Downloads folder and double-click on the downloaded `.exe` file.
 2. Follow the instructions on the screen. If you are unsure about any setting, accept the defaults. You can change them later.
 
-3. When the installation finishes, from the Start menu, search and open Anaconda Prompt. You should see (base) in the command line prompt. This tells you that you’re in your `base` `conda` environment, which is a "skeleton" environment. Nothing much there. It should look something like this (with your username instead of `jmneme`):
+3. When the installation finishes, from the Start menu, search and open Anaconda Prompt. You should see something like the following image (it will say your username and path instead of `C:\Users\jmneme`), but you should have `(base)` at the beginning. This tells you that you’re in your `base` `conda` environment, which is a "skeleton" environment.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/f4d1f39e-932e-457d-a95d-401bfb7e17ed" width="80%"/>
@@ -64,9 +64,9 @@ Once the installation is complete, open VSCode. You should see a screen like thi
 <img src="https://github.com/user-attachments/assets/de1b4a24-be55-4e4b-8e8a-25c589c71f48" width="80%"/>
 </p>
 
-1. Click on `"Open Folder"` and open the folder for this course. If you haven't created one, do it - you can name it something like `KSA206`. 
+1. Click on `"Open Folder"` and open the folder for this course. If you haven't created one, do it - you can name it something like `KSA205`. 
 2. Click on new file and select Jupyter Notebook.
-3. Click on Select Kernel, and select `python interpreter`. VSCode will automatically install the python interpreter, and you will be able to select the `ksa206` environment:
+3. Click on Select Kernel, and select `python interpreter`. VSCode will automatically install the python interpreter, and you will be able to select the `ksa205` environment:
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/c6e51833-53cf-4043-bac9-8fe443551680" width="80%"/>
